@@ -1,0 +1,6 @@
+4 hilos hacen 10000 compras c/u (4 operaciones) sobre un nodo con 100000 ventas
+alternativa                p50 us   p99 us  p99.9 us     max us  reportes    ms/reporte compras ms
+sin reporte                  0.25    30.25      75.3       3800         0             0         66
+hilo, todo de una vez        0.25    36.25     111.2       8087        17            12        147
+hilo, por lotes              0.21   105.75     330.2       3572        15            12        121
+proceso aparte               0.25    31.00      80.2       3302         2            54         55

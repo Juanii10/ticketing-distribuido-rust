@@ -1,0 +1,11 @@
+1000 entradas, 20 rondas por hilo, 16 particiones o puertas
+hilos   estrategia              validaciones/s   aceptadas
+1       lock global                   85121596        1000
+1       mapa particionado             48617442        1000
+1       actor por puerta                 36004        1000
+8       lock global                   21378705        1000
+8       mapa particionado             45854036        1000
+8       actor por puerta                207126        1000
+32      lock global                   17714424        1000
+32      mapa particionado             40365497        1000
+32      actor por puerta                412085        1000

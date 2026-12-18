@@ -1,0 +1,6 @@
+[carga] 15295 compras confirmadas en 6.0 s (2548/s); respuestas {'OK RESERVA CONFIRMADA': 15295}; sockets en TIME_WAIT hacia los mocks: 19859
+[carga] logs {1: 61180, 2: 61180, 3: 61180}; reservas por estado {'CONFIRMADA': 15295}; cobros 15295; mails 15295
+[carga] invariantes OK
+
+RESUMEN
+  carga: OK

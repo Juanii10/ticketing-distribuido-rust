@@ -1,0 +1,22 @@
+Núcleos disponibles: 6
+
+Reservar y liberar, cada hilo en su propia zona
+ hilos    global (op/s)  por zona (op/s)   mejora
+     1         13423756          6363600    0.47x
+     2         11563686          7207803    0.62x
+     4          6792457          9493060    1.40x
+     8          4663944          6337151    1.36x
+
+Reservar y liberar, todos los hilos en la misma zona
+ hilos    global (op/s)  por zona (op/s)   mejora
+     1         13100974          6403628    0.49x
+     2         11140963          8116403    0.73x
+     4          7118414          6059028    0.85x
+     8          4824130          3945049    0.82x
+
+Reservar, liberar y contar libres, cada hilo en su propia zona
+ hilos    global (op/s)  por zona (op/s)   mejora
+     1           987038           933356    0.95x
+     2           860331          1318452    1.53x
+     4           683762          1658127    2.43x
+     8           607981          1068189    1.76x

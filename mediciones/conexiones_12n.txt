@@ -1,0 +1,8 @@
+﻿# benchmark_conexiones: un nodo, 12 nucleos, Windows, --release, 3 minutos entre corridas grandes
+atencion  conex. abiertas abrir (s) +memoria MiB   hilos   CPU s respondió    p50 ms    p99 ms
+hilo        1000     1000       2.7        28.0    1011     1.2    100.0%      0.70      1.95
+pool:8      1000     1000       0.7         0.5      19     0.8      3.1%      0.42   2415.20
+async       1000     1000       2.6         9.9      19     1.7    100.0%      0.93      1.68
+hilo       10000    10000      22.5       274.7   10011    11.0    100.0%      3.03     14.62
+pool:8     10000    10000      20.1         4.6      19     2.4      0.3%      0.55   2871.28
+async      10000    10000      27.8        97.2      16     9.2    100.0%      3.43     27.00

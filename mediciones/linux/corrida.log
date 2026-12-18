@@ -1,0 +1,142 @@
+== preparación 14:12:05
+debconf: delaying package configuration, since apt-utils is not installed
+máquina: Linux 6.10.14-linuxkit aarch64, 6 núcleos, 7.7 GB
+rustc: rustc 1.100.0 (0ef1bc386 2026-11-09)
+versión: main c053556
+fecha: Mon Nov 23 14:14:58 UTC 2026
+   Compiling carga_nodo v0.1.0 (/repo/carga_nodo)
+    Finished `release` profile [optimized] target(s) in 6.35s
+== cluster: atención 14:15:05
+máquina: Linux aarch64, 6 núcleos
+# estrategia clientes repeticion pedidos_s p50_ms p99_ms p999_ms ok err fallas rss_mb cpu_s
+hilo 10 1 88521 0.03 0.17 0.67 1000 0 0 2.2 0.01
+hilo 10 2 87303 0.03 0.23 4.65 1000 0 0 2.3 0.01
+hilo 10 3 175414 0.04 0.18 0.27 1000 0 0 2.2 0.01
+hilo 100 1 243365 0.25 0.69 1.70 10000 0 0 4.0 0.11
+hilo 100 2 234779 0.28 0.73 2.12 10000 0 0 4.2 0.12
+hilo 100 3 217588 0.28 0.95 7.50 10000 0 0 4.4 0.13
+hilo 1000 1 62292 0.28 1.87 249.52 100000 0 0 6.4 1.05
+hilo 1000 2 85581 0.31 1.43 43.65 100000 0 0 6.8 0.91
+hilo 1000 3 76016 0.29 1.65 37.05 100000 0 0 6.9 0.95
+pool:8 10 1 122516 0.03 0.12 2.42 1000 0 0 1.9 0.02
+pool:8 10 2 113501 0.03 0.12 2.69 1000 0 0 2.0 0.01
+pool:8 10 3 124808 0.03 0.09 2.48 1000 0 0 1.9 0.02
+pool:8 100 1 218637 0.02 0.26 28.39 10000 0 0 2.2 0.11
+pool:8 100 2 219148 0.03 0.21 31.01 10000 0 0 2.1 0.12
+pool:8 100 3 315935 0.01 0.18 20.60 10000 0 0 2.3 0.08
+pool:8 1000 1 337002 0.02 0.76 210.80 100000 0 0 2.5 0.84
+pool:8 1000 2 339295 0.02 1.21 196.27 100000 0 0 2.3 0.82
+pool:8 1000 3 73971 0.02 1.17 154.25 100000 0 0 2.4 0.91
+pool:64 10 1 143236 0.05 0.14 0.24 1000 0 0 2.7 0.02
+pool:64 10 2 134838 0.05 0.12 0.15 1000 0 0 2.9 0.02
+pool:64 10 3 161755 0.04 0.12 0.19 1000 0 0 2.8 0.02
+pool:64 100 1 225611 0.22 0.58 14.66 10000 0 0 3.7 0.13
+pool:64 100 2 220548 0.23 0.69 13.66 10000 0 0 3.7 0.13
+pool:64 100 3 250261 0.20 0.48 12.11 10000 0 0 3.9 0.12
+pool:64 1000 1 80869 0.17 1.25 109.99 100000 0 0 5.7 0.91
+pool:64 1000 2 85499 0.15 1.40 138.74 100000 0 0 5.6 0.90
+pool:64 1000 3 89683 0.15 1.06 182.71 100000 0 0 5.9 0.88
+async 10 1 87848 0.07 0.21 3.54 1000 0 0 2.3 0.01
+async 10 2 79041 0.09 0.19 3.03 1000 0 0 2.2 0.01
+async 10 3 80109 0.09 0.23 3.76 1000 0 0 2.2 0.02
+async 100 1 204045 0.34 2.13 4.12 10000 0 0 3.2 0.10
+async 100 2 213433 0.31 2.11 3.96 10000 0 0 3.2 0.09
+async 100 3 194395 0.36 2.02 4.87 10000 0 0 3.1 0.09
+async 1000 1 73473 0.96 5.33 27.43 100000 0 0 8.0 0.71
+async 1000 2 73947 0.88 6.14 18.74 100000 0 0 8.0 0.72
+async 1000 3 72471 0.79 5.71 209.37 100000 0 0 7.4 0.68
+resultados en /salida/cluster/atencion_20261123_141509.txt
+== cluster: sincronización 14:16:08
+máquina: Linux aarch64, 6 núcleos
+# estrategia atraso repeticion entradas bytes ms rondas rss_replica_mb
+uno 40 1 40 2012 7 1 2.2
+uno 40 2 40 2012 7 1 2.2
+uno 40 3 40 2012 8 1 2.2
+uno 400 1 400 20944 54 1 2.4
+uno 400 2 400 20944 54 1 2.4
+uno 400 3 400 20944 56 1 2.4
+uno 4000 1 4000 220386 367 4 3.9
+uno 4000 2 4000 220386 385 4 3.9
+uno 4000 3 4000 220386 461 4 3.8
+lote:10 40 1 40 1512 5 1 2.4
+lote:10 40 2 40 1512 4 1 2.2
+lote:10 40 3 40 1512 4 1 2.4
+lote:10 400 1 400 15601 29 1 2.5
+lote:10 400 2 400 15601 29 1 2.5
+lote:10 400 3 400 15601 29 1 2.5
+lote:10 4000 1 4000 163382 305 4 4.1
+lote:10 4000 2 4000 163382 225 4 4.1
+lote:10 4000 3 4000 163382 229 4 4.1
+lote:100 40 1 40 1473 4 1 2.4
+lote:100 40 2 40 1473 5 1 2.2
+lote:100 40 3 40 1473 4 1 2.2
+lote:100 400 1 400 15110 29 1 2.5
+lote:100 400 2 400 15110 24 1 2.5
+lote:100 400 3 400 15110 27 1 2.5
+lote:100 4000 1 4000 158121 217 4 4.0
+lote:100 4000 2 4000 158121 201 4 4.0
+lote:100 4000 3 4000 158121 204 4 4.0
+lote:1000 40 1 40 1473 4 1 2.2
+lote:1000 40 2 40 1473 4 1 2.4
+lote:1000 40 3 40 1473 3 1 2.2
+lote:1000 400 1 400 15065 25 1 2.5
+lote:1000 400 2 400 15065 26 1 2.5
+lote:1000 400 3 400 15065 26 1 2.5
+lote:1000 4000 1 4000 157558 199 4 4.2
+lote:1000 4000 2 4000 157558 229 4 4.2
+lote:1000 4000 3 4000 157558 202 4 4.2
+resultados en /salida/cluster/sincronizacion_20261123_141608.txt
+== cluster: failover 14:18:22
+máquina: Linux aarch64, 6 núcleos
+# latido_ms repeticion failover_ms pedidos_ok pedidos_fallados
+300 1 921 350 0
+300 2 624 350 0
+300 3 641 350 0
+300 4 625 350 0
+300 5 629 350 0
+100 1 315 350 0
+100 2 304 350 0
+100 3 310 350 0
+100 4 314 350 0
+100 5 308 350 0
+resultados en /salida/cluster/failover_20261123_141823.txt
+== validación de ingreso con el generador 14:18:42
+global c1: validaciones_por_segundo=336619
+global c2: validaciones_por_segundo=320924
+global c3: validaciones_por_segundo=324466
+particionado c1: validaciones_por_segundo=282416
+particionado c2: validaciones_por_segundo=306875
+particionado c3: validaciones_por_segundo=328366
+actores c1: validaciones_por_segundo=179432
+actores c2: validaciones_por_segundo=173465
+actores c3: validaciones_por_segundo=166460
+== benchmark benchmark_almacenes 14:19:10
+  salida: 11 líneas, código 0
+== benchmark benchmark_candados 14:19:19
+  salida: 22 líneas, código 0
+== benchmark benchmark_analytics 14:19:21
+  salida: 10 líneas, código 0
+== benchmark benchmark_reportes 14:19:21
+  salida: 6 líneas, código 0
+== benchmark benchmark_conexiones 14:19:23
+  salida: 10 líneas, código 0
+== carga de compras de punta a punta 14:31:03
+final c1: 15625 compras confirmadas en 6.0 s (2602/s), TIME_WAIT hacia los mocks: 0
+sin_pr14 c1: 15295 compras confirmadas en 6.0 s (2548/s), TIME_WAIT hacia los mocks: 19859
+final c2: 15466 compras confirmadas en 6.0 s (2576/s), TIME_WAIT hacia los mocks: 0
+sin_pr14 c2: 15438 compras confirmadas en 6.0 s (2571/s), TIME_WAIT hacia los mocks: 20022
+final c3: 15438 compras confirmadas en 6.0 s (2572/s), TIME_WAIT hacia los mocks: 0
+sin_pr14 c3: 15469 compras confirmadas en 6.0 s (2577/s), TIME_WAIT hacia los mocks: 20006
+== escenarios de consistencia 14:35:58
+RESUMEN
+  contencion: OK
+  validar: OK
+  lenta: OK
+  congelado: OK
+  despierta: OK
+  ack: OK
+  vencimiento: OK
+  cancelar: OK
+  reinicio: OK
+  caos: OK
+== fin 14:37:40

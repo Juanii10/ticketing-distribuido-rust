@@ -1,0 +1,8 @@
+# benchmark_reportes: 12 nucleos, Windows, --release
+# cargo build --release -p reportes && cargo run --release -p reportes --example benchmark_reportes
+4 hilos hacen 10000 compras c/u (4 operaciones) sobre un nodo con 100000 ventas
+alternativa                p50 us   p99 us  p99.9 us     max us  reportes    ms/reporte compras ms
+sin reporte                  1.20    37.00      91.1      18949         0             0        261
+hilo, todo de una vez        1.30    43.30     120.7      54355        10            72        579
+hilo, por lotes              1.20   313.90     425.7      18535        14            48        592
+proceso aparte               1.10    35.80      86.0      17212         2           263        251

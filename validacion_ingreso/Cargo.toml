@@ -1,0 +1,10 @@
+[package]
+name = "validacion_ingreso"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "sync", "time"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "reportes"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "reporte_log"
+path = "src/main.rs"
+
+[dependencies]
+analytics = { path = "../analytics" }
+nodo = { path = "../nodo" }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+inventario = { path = "../inventario" }

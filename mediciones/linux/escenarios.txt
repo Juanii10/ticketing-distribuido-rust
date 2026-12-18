@@ -1,0 +1,48 @@
+[contencion] 0 reservas de 3 en 0.0s, 0 asientos, 0 distintos, libres al final: evento
+[contencion] logs {1: 0, 2: 0, 3: 0}; reservas por estado {}; cobros 0; mails 0
+[contencion] invariantes OK
+[validar] 30 molinetes con 1-0-0-0: {'ERR ENTRADA_YA_USADA': 29, 'OK': 1}
+[validar] logs {1: 5, 2: 5, 3: 5}; reservas por estado {'CONFIRMADA': 1}; cobros 1; mails 2
+[validar] invariantes OK
+[lenta] réplica 2 pausada: mediana 0 ms, máx 1 ms; líder antes 1, después 1
+[lenta] logs {1: 20, 2: 20, 3: 20}; reservas por estado {'RESERVADA': 20}; cobros 0; mails 0
+[lenta] invariantes OK
+[congelado] líder 1 congelado; mientras tanto asumió 2; después de despertar responden como líder: [2]; {'OK RESERVA CONFIRMADA': 600}
+[congelado] logs {1: 2400, 2: 2400, 3: 2400}; reservas por estado {'CONFIRMADA': 600}; cobros 600; mails 600
+[congelado] invariantes OK
+[despierta] líder 1, réplica congelada 2 (logs {1: 20, 2: 0, 3: 20}); después de despertar el líder es 1; escritura siguiente: OK RESERVA 21 1795444646091 RESERVADA 0-0-20
+[despierta] logs {1: 21, 2: 21, 3: 21}; reservas por estado {'RESERVADA': 21}; cobros 0; mails 0
+[despierta] invariantes OK
+[ack] con la 2 congelada: ERR SIN_QUORUM
+[ack] logs tras despertar la 2: lider 1, 2: 2
+[ack] siguiente escritura con la 2 despierta: OK RESERVA 3 1795444652617 RESERVADA 0-0-3 0-0-4 0-0-5
+[ack] con la 3 de vuelta: OK RESERVA 4 1795444655623 RESERVADA 0-0-6 0-0-7 0-0-8 0-0-9
+[ack] logs {1: 4, 2: 4, 3: 4}; reservas por estado {'RESERVADA': 4}; cobros 0; mails 0
+[ack] invariantes OK
+[vencimiento] {'OK RESERVA CONFIRMADA': 39, 'ERR RECHAZADO vencida': 80, 'ERR RECHAZADO en': 61}
+[vencimiento] logs {1: 438, 2: 438, 3: 438}; reservas por estado {'CONFIRMADA': 39, 'CANCELADA VENCIO': 141}; cobros 39; mails 39
+[vencimiento] invariantes OK
+[cancelar] {'cancelar ERR RECHAZADO en': 24, 'comprar OK RESERVA CONFIRMADA': 24, 'cancelar OK RESERVA CANCELADA': 16, 'comprar ERR RECHAZADO en': 16}
+[cancelar] logs {1: 128, 2: 128, 3: 128}; reservas por estado {'CONFIRMADA': 24, 'CANCELADA CANCELADO': 16}; cobros 24; mails 24
+[cancelar] invariantes OK
+[reinicio] antes de matar a todos: 10 en COBRANDO
+[reinicio] logs {1: 40, 2: 40, 3: 40}; reservas por estado {'CONFIRMADA': 10}; cobros 10; mails 20
+[reinicio] invariantes OK
+[caos] pauso la réplica 2 2 s
+[caos] mato al líder 1
+[caos] vuelve el 1
+[caos] respuestas a COMPRAR: {'OK RESERVA CANCELADA': 271, 'OK RESERVA CONFIRMADA': 959, 'OK RESERVA COBRADA': 61, 'OK RESERVA COBRANDO': 30}
+[caos] logs {1: 5006, 2: 5006, 3: 5006}; reservas por estado {'CANCELADA RECHAZADO': 278, 'CONFIRMADA': 1043}; cobros 1321; mails 2071
+[caos] invariantes OK
+
+RESUMEN
+  contencion: OK
+  validar: OK
+  lenta: OK
+  congelado: OK
+  despierta: OK
+  ack: OK
+  vencimiento: OK
+  cancelar: OK
+  reinicio: OK
+  caos: OK

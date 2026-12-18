@@ -1,0 +1,10 @@
+Escenario 1: 4 hilos registran 250000 ventas c/u con un lector consultando cada 1ms
+  contadores atomicos        83879423 registros/s            7 consultas hechas
+  consulta bajo demanda      54906967 registros/s           10 consultas hechas
+Escenario 2: tiempo de una consulta segun las ventas guardadas
+       1000 ventas  contadores atomicos    6ns
+       1000 ventas  consulta bajo demanda  266ns
+     100000 ventas  contadores atomicos    4ns
+     100000 ventas  consulta bajo demanda  30.012µs
+    1000000 ventas  contadores atomicos    6ns
+    1000000 ventas  consulta bajo demanda  331.931µs

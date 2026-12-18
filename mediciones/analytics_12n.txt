@@ -1,0 +1,12 @@
+# benchmark_analytics: 12 nucleos, Windows, --release
+# cargo run --release -p analytics --example benchmark_analytics
+Escenario 1: 4 hilos registran 250000 ventas c/u con un lector consultando cada 1ms
+  contadores atomicos        17622698 registros/s           21 consultas hechas
+  consulta bajo demanda       2131731 registros/s          136 consultas hechas
+Escenario 2: tiempo de una consulta segun las ventas guardadas
+       1000 ventas  contadores atomicos    50ns
+       1000 ventas  consulta bajo demanda  5.815µs
+     100000 ventas  contadores atomicos    80ns
+     100000 ventas  consulta bajo demanda  709.31µs
+    1000000 ventas  contadores atomicos    25ns
+    1000000 ventas  consulta bajo demanda  2.792035ms

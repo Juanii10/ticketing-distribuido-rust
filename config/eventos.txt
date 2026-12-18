@@ -1,0 +1,3 @@
+# id  nombre (sin espacios)  zonas como filas x asientos por fila
+1 River-Boca 10x20 5x30
+2 Argentina-Brasil 8x25

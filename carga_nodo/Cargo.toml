@@ -1,0 +1,13 @@
+[package]
+name = "carga_nodo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nodo = { path = "../nodo" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros"] }
+
+[lints]
+workspace = true

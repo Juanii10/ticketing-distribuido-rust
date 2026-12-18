@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["common", "mock_mail", "mock_pagos", "validacion_ingreso", "generador_carga", "inventario", "nodo", "carga_nodo", "analytics", "reportes", "prototipo_eleccion"]
+
+[workspace.lints.clippy]
+missing_docs_in_private_items = "warn"

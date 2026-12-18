@@ -1,0 +1,6 @@
+hilos=32 entradas=1000 rondas=20
+validaciones=640000 duracion_s=5.607
+validaciones_por_segundo=114139
+latencia_us p50=223 p99=752 p999=1566
+aceptadas=1000 ya_usadas=639000 inexistentes=0 otras=0 hilos_con_error=0
+entradas_aceptadas_mas_de_una_vez=0

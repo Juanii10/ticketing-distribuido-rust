@@ -1,0 +1,10 @@
+atencion  conex. abiertas abrir (s) +memoria MiB   hilos   CPU s respondió    p50 ms    p99 ms
+hilo        1000     1000       4.1        11.6     873     0.3    100.0%      0.15      0.33
+pool:8      1000     1000       3.1         0.0      15     0.1      3.1%      0.18   2313.30
+async       1000     1000       3.1         7.9      13     0.4    100.0%      0.17      0.33
+  esperando 180 s a que se liberen los puertos temporales
+hilo       10000    10000      41.0       106.6    8031     2.8     99.4%      0.22      1.05
+  esperando 180 s a que se liberen los puertos temporales
+pool:8     10000    10000       8.2         0.1      15     0.1      0.3%      0.16   2729.25
+  esperando 180 s a que se liberen los puertos temporales
+async      10000    10000      11.3        87.2      13     1.7    100.0%      0.18      0.58

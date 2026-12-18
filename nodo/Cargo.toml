@@ -1,0 +1,12 @@
+[package]
+name = "nodo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+analytics = { path = "../analytics" }
+inventario = { path = "../inventario" }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "sync", "time", "macros"] }
+
+[lints]
+workspace = true

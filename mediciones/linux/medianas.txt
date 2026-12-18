@@ -1,0 +1,44 @@
+
+## Atención (cluster/atencion_20261123_141509.txt)
+estrategia | clientes | pedidos_s | p50_ms | p99_ms | p999_ms | ok | err | fallas | rss_mb | cpu_s
+hilo | 10 | 88521 | 0.03 | 0.18 | 0.67 | 1000 | 0 | 0 | 2.2 | 0.01
+hilo | 100 | 234779 | 0.28 | 0.73 | 2.12 | 10000 | 0 | 0 | 4.2 | 0.12
+hilo | 1000 | 76016 | 0.29 | 1.65 | 43.65 | 100000 | 0 | 0 | 6.8 | 0.95
+pool:8 | 10 | 122516 | 0.03 | 0.12 | 2.48 | 1000 | 0 | 0 | 1.9 | 0.02
+pool:8 | 100 | 219148 | 0.02 | 0.21 | 28.39 | 10000 | 0 | 0 | 2.2 | 0.11
+pool:8 | 1000 | 337002 | 0.02 | 1.17 | 196.27 | 100000 | 0 | 0 | 2.4 | 0.84
+pool:64 | 10 | 143236 | 0.05 | 0.12 | 0.19 | 1000 | 0 | 0 | 2.8 | 0.02
+pool:64 | 100 | 225611 | 0.22 | 0.58 | 13.66 | 10000 | 0 | 0 | 3.7 | 0.13
+pool:64 | 1000 | 85499 | 0.15 | 1.25 | 138.74 | 100000 | 0 | 0 | 5.7 | 0.9
+async | 10 | 80109 | 0.09 | 0.21 | 3.54 | 1000 | 0 | 0 | 2.2 | 0.01
+async | 100 | 204045 | 0.34 | 2.11 | 4.12 | 10000 | 0 | 0 | 3.2 | 0.09
+async | 1000 | 73473 | 0.88 | 5.71 | 27.43 | 100000 | 0 | 0 | 8 | 0.71
+
+## Sincronización (cluster/sincronizacion_20261123_141608.txt)
+estrategia | atraso | entradas | bytes | ms | rondas | rss_replica_mb
+uno | 40 | 40 | 2012 | 7 | 1 | 2.2
+uno | 400 | 400 | 20944 | 54 | 1 | 2.4
+uno | 4000 | 4000 | 220386 | 385 | 4 | 3.9
+lote:10 | 40 | 40 | 1512 | 4 | 1 | 2.4
+lote:10 | 400 | 400 | 15601 | 29 | 1 | 2.5
+lote:10 | 4000 | 4000 | 163382 | 229 | 4 | 4.1
+lote:100 | 40 | 40 | 1473 | 4 | 1 | 2.2
+lote:100 | 400 | 400 | 15110 | 27 | 1 | 2.5
+lote:100 | 4000 | 4000 | 158121 | 204 | 4 | 4
+lote:1000 | 40 | 40 | 1473 | 4 | 1 | 2.2
+lote:1000 | 400 | 400 | 15065 | 26 | 1 | 2.5
+lote:1000 | 4000 | 4000 | 157558 | 202 | 4 | 4.2
+
+## Failover (cluster/failover_20261123_141823.txt)
+latido_ms | failover_ms | pedidos_ok | pedidos_fallados
+300 | 629 | 350 | 0
+100 | 310 | 350 | 0
+
+## Validación con el servidor real (mediana de 3)
+global: 324466/s p50=78us p99=250us dobles=0
+particionado: 306875/s p50=76us p99=250us dobles=0
+actores: 173465/s p50=160us p99=411us dobles=0
+
+## Compras de punta a punta (mediana de 3)
+final: 2576 compras/s, respondidas sin terminar 0, TIME_WAIT 0, corridas 3
+sin_pr14: 2571 compras/s, respondidas sin terminar 0, TIME_WAIT 20006, corridas 3
